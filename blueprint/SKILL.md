@@ -1,9 +1,9 @@
 ---
-name: building-by-blueprint
+name: blueprint
 description: Use when the user explicitly invokes /blueprint, says "按蓝图施工" / "走蓝图模式" / "用蓝图规范", or otherwise explicitly requests blueprint-driven workflow to build a multi-step project from scratch. Do not self-trigger on tasks that merely look project-like — wait for explicit invocation.
 ---
 
-# Building by Blueprint
+# Blueprint
 
 ## Overview
 
